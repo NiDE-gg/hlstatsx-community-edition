@@ -2,8 +2,8 @@
 
 -- This file is only needed for new installations.
 
-SET @DBVERSION="175";
-SET @VERSION="1.19.3";
+SET @DBVERSION="176";
+SET @VERSION="1.19.4";
 
 -- --------------------------------------------------------
 
